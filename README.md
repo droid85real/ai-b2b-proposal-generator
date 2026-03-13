@@ -2,6 +2,16 @@
 
 A full-stack application that generates **sustainability-focused product proposals** for B2B clients using AI (Google Gemini). Users provide client details and budget; the system returns a structured proposal (product mix, budget allocation, cost breakdown, impact summary) and saves it to MongoDB.
 
+## 🎥 Demo
+
+![Demo GIF](demo/ai-b2b-proposal.gif)
+
+<br />
+
+### Watch on YouTube
+
+[![Watch the demo](https://img.youtube.com/vi/48wlWAou7gY/0.jpg)](https://youtu.be/48wlWAou7gY)
+
 ## Stack
 
 - **Frontend:** Next.js 14 (App Router), TypeScript, TailwindCSS, React Server Components where applicable
